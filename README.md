@@ -16,6 +16,12 @@
 
 ---
 
+### 🧪 what i am building
+
+[![Vard: my own programming language](./assets/vard-card.svg)](https://github.com/lyx0z/Vard)
+
+---
+
 ### 🫥 afk
 
 - ⚔️ losing MMR in **Dota 2** (invoker enjoyer) & loving **Sekiro**(currently 5th playthrough)
